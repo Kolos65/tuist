@@ -1,0 +1,15 @@
+{
+  "originHash" : "5fd063a4fb3fdf35a2f9947fcd837aaca294810904ff1546114a51776290cf9f",
+  "pins" : [
+    {
+      "identity" : "asyncbinding",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Kolos65/AsyncBinding",
+      "state" : {
+        "revision" : "060b6d6c53babf8d2d1193ca3364b586cbfb57d6",
+        "version" : "0.0.2"
+      }
+    }
+  ],
+  "version" : 3
+}
